@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Responsive Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="logo">
+    <img src="logo.jpeg" alt="Logo">
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="home">
+  <h1 class="h-primary center">Welcome To Our Website</h1>
+  <p class="h-secondary center">
+    Tasty Meals, Delivered Fresh
+    Fresh, delicious meals delivered straight to your doorstep.
+  </p>
+  <button class="btn">Get Started</button>
+</section> <!-- FIX: closed home section -->
+
+<section class="services-container" id="services">
+  <h1 class="h-primary center">Our Services</h1>
+
+  <div class="services">
+    <div class="box">
+      <img src="Yummy 🤩🤩.jpeg" alt="Yummy Food" class="service-img">
+      <h2 class="h-secondary center">fries</h2>
+      <p>Fresh and delicious fries delivered to your doorstep.</p>
+    </div>
+
+    <div class="box">
+      <img src="burger.jpeg" alt="Delicious Burger" class="service-img">
+      <h2 class="h-secondary center">Burgers</h2>
+      <p>Juicy, cheesy and freshly prepared burgers.</p>
+    </div>
+
+    <div class="box">
+      <img src="pizza.jpeg" alt="Delicious Pizza" class="service-img">
+      <h2 class="h-secondary center">Pizza</h2>
+      <p>Hot and cheesy pizzas made with love.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h1 class="h-primary center">About Us</h1>
+  <p class="h-secondary center">
+    We are committed to providing fresh, healthy meals.
+  </p>
+</section>
+
+<section id="contact">
+  <h1 class="h-primary center">Contact Us</h1>
+  <p class="h-secondary center">Have questions? Our support team is here.</p>
+  <button class="btn">Get in Touch</button>
+</section>
+  <section id="client-section"> <!-- FIX: removed space -->
+    <h1 class="h-primary center">supponsers</h1>
+    <div id="client-item"> <!-- FIX: typo corrected -->
+      <img src="Screenshot 2026-01-03 152534.png" alt="client1">
+    </div>
+  </section>
+
+<section class="order-form">
+  <h2>Order Food</h2>
+
+  
+
+  <form action="#" method="post">
+    <label>Full Name</label><br>
+    <input type="text" required><br><br>
+
+    <label>Mobile Number</label><br>
+    <input type="tel" required><br><br>
+
+    <label>Email</label><br>
+    <input type="email"><br><br>
+
+    <label>Delivery Address</label><br>
+    <textarea rows="3" required></textarea><br><br>
+
+    <label>Select Food</label><br>
+    <select required>
+      <option value="">-- Choose Item --</option>
+      <option>Pizza</option>
+      <option>Momos</option>
+      <option>Burger</option>
+      <option>Veg Thali</option>
+    </select><br><br>
+
+    <label>Quantity</label><br>
+    <input type="number" min="1" value="1"><br><br>
+
+    <button class="btn">Place Order</button>
+  </form>
+</section> <!-- FIX: form correctly wrapped -->
+
+</body>
+</html>
+
+

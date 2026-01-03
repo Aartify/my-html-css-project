@@ -1,0 +1,136 @@
+/* css reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Root variables */
+:root {
+  --navbar-height: 60px;
+}
+
+/* Navbar */
+#navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--navbar-height);
+  padding: 0 20px;
+  background-color: #333;
+}
+
+/* Logo */
+.logo img {
+  height: 35px;
+  width: auto;
+}
+
+/* Nav links */
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li {
+  margin-left: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  color: #f4a261;
+}
+
+/* home section */
+#home {
+  display: flex;
+  flex-direction: column;
+  padding: 3px 200px;
+  height: 400px;                /* FIX */
+  justify-content: center;      /* FIX */
+  align-items: center;
+  position: relative;           /* FIX for ::before */
+}
+
+#home::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url('download (5).jpeg') no-repeat center/cover;
+  opacity: 0.8;
+  z-index: -1;
+}
+
+#home h1,
+#home p {
+  color: #fff;
+  text-align: center;
+}
+
+/* services section */
+#services {
+  padding: 50px 20px;
+  background-color: #f9f9f9;
+}
+
+#services .box {                /* FIX: id name */
+  padding: 20px;
+  margin: 10px;
+  background-color: #fff;
+  text-align: center;
+}
+
+#services .box img {            /* FIX: typo */
+  width: 80px;
+  height: 80px;
+  margin-bottom: 15px;
+}
+
+#services .box p {
+  font-size: 1rem;
+  color: #666;
+}
+
+/* client section */
+#client-section {               /* FIX: correct id */
+  position: relative;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* utility classes */
+.h-primary {
+  font-size: 2.5rem;
+  padding: 12px 0;
+}
+
+.h-secondary {                  /* FIX: spelling */
+  font-size: 1.5rem;
+  padding: 8p
+section {
+  position: relative;
+}
+#home::before {
+  background: url('backg.jpeg') no-repeat center/cover;
+}
+
+#services::before {
+  background: url('backg.jpeg') no-repeat center/cover;
+}
+
+#about::before {
+  background: url('backg.jpeg') no-repeat center/cover;
+}
+
+#contact::before {
+  background: url('backg.jpeg') no-repeat center/cover;
+}
